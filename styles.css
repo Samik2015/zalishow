@@ -38,14 +38,14 @@ header {
   display: flex;
   align-items: center;
   gap: 18px
-}
 .seal {
   width: 90px;
   height: 90px;
   object-fit: contain;
   border-radius: 50%;
-  background: #000;
-  flex: none
+  background: transparent;
+  flex: none;
+  display: block;
 }
 .brand {
   min-width: 0
