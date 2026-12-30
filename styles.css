@@ -130,7 +130,8 @@ main {
   color: #e8eee8
 }
 .hero .seal-large {
-  width: min(100%, 300px);
+  width: 380px;
+  max-width: 100%;
   height: auto;
   justify-self: center;
   border-radius: 50%;
