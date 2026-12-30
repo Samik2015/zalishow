@@ -129,10 +129,11 @@ main {
   color: #e8eee8
 }
 .hero .seal-large {
-  width: min(100%,230px);
+  width: min(100%, 300px);
+  height: auto;
   justify-self: center;
   border-radius: 50%;
-  box-shadow: 0 0 0 5px #d8b34c55
+  box-shadow: 0 0 0 5px #d8b34c55;
 }
 .kicker {
   font: 700 11px Arial,sans-serif;
