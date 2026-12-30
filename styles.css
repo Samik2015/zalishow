@@ -31,20 +31,20 @@ header {
   color: white;
   border-bottom: 4px solid var(--gold);
 }
-}
 
 .header-inner {
-  max-width: 1160px;
-  margin: auto;
-  padding: 22px 24px;
-  display: flex;
-  align-items: center;
-  gap: 18px;
+  padding: 16px;
+  gap: 13px;
 }
 
 .seal {
-  width: 90px;
-  height: 90px;
+  width: 65px;
+  height: 65px;
+}
+
+.seal {
+  width: 100px;
+  height: 100px;
   object-fit: contain;
   border-radius: 50%;
   background: transparent;
