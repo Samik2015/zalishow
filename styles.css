@@ -29,7 +29,9 @@ a {
 header {
   background: var(--green);
   color: white;
-  border-bottom: 4px solid var(--gold)
+  border-bottom: 4px solid var(--gold);
+}
+
 .header-inner {
   max-width: 1160px;
   margin: auto;
